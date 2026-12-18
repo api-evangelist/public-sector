@@ -72,7 +72,7 @@ Industry-vertical index for the public-sector / government API landscape across 
 
 Everything profiled for Public Sector is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/public-sector/](https://apis.io/providers/public-sector/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (26)
 
 - [api.data.gov](https://apis.io/apis/public-sector/apidatagov/) — Free API management gateway operated by the U.S. General Services Administration's Technology Transformation Services. Fronts the API keys, rate limiting,…
 - [data.gov (CKAN catalog)](https://apis.io/apis/public-sector/datagov-ckan-catalog/) — The U.S. federal open data catalog at catalog.data.gov, powered by the open-source CKAN platform. The CKAN Action API at…
@@ -95,24 +95,34 @@ Everything profiled for Public Sector is published on APIs.io rather than in thi
 - [Tyler Technologies](https://apis.io/apis/public-sector/tyler-technologies/) — Largest U.S. vendor of mission-critical software to state and local government. Product portfolio spans Courts & Justice (case management, e-filing, jury…
 - [OpenGov](https://apis.io/apis/public-sector/opengov/) — OpenGov sells a cloud ERP, budgeting, financial-reporting, permitting, licensing, and procurement suite to U.S. state and local governments. Originally a…
 - [API Evangelist Federal Agencies Roundup](https://apis.io/apis/public-sector/api-evangelist-federal-agencies-roundup/) — Kin Lane's 2026-05-05 roundup at apievangelist.com indexes 211 U.S. federal agencies and their public-facing APIs, RSS feeds, open-data surfaces, and…
+- [Public Sector Collections API](https://apis.io/apis/public-sector/public-sector-collections-api/) — Discover new and updated documents based on GovInfo lastModified date/time
+- [Public Sector Packages API](https://apis.io/apis/public-sector/public-sector-packages-api/) — Return content and metadata for individual packages
+- [Public Sector Published API](https://apis.io/apis/public-sector/public-sector-published-api/) — Discover documents on GovInfo based on official publication date
+- [Public Sector Related API](https://apis.io/apis/public-sector/public-sector-related-api/) — Discover relationships between documents available on GovInfo
+- [Public Sector Search API](https://apis.io/apis/public-sector/public-sector-search-api/) — Discover documents on GovInfo using search queries and field operators available in the GovInfo UI
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### Agentic access (1)
 
-GraphQL schemas.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Moved to /providers/public-sector/](https://apis.io/graphqls/public-sector/public-sector-graphql/)
+- [Public Sector Agentic Access](https://apis.io/agentic-access/public-sector/public-sector-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
 - [PublicSectorAgency](https://apis.io/schemas/public-sector/public-sector-agency/)
+- [CollectionContainer](https://apis.io/schemas/public-sector/public-sector-collection-container/)
+- [CollectionSummary](https://apis.io/schemas/public-sector/public-sector-collection-summary/)
 - [PublicSectorDataset](https://apis.io/schemas/public-sector/public-sector-dataset/)
+- [GranuleContainer](https://apis.io/schemas/public-sector/public-sector-granule-container/)
 - [PublicSectorRegulation](https://apis.io/schemas/public-sector/public-sector-regulation/)
+- [SearchRequest](https://apis.io/schemas/public-sector/public-sector-search-request/)
+- [SearchResponse](https://apis.io/schemas/public-sector/public-sector-search-response/)
 
 #### JSON Structure (3)
 
@@ -142,17 +152,25 @@ Example requests and responses.
 - [Public Sector Dataset Example](https://apis.io/examples/public-sector/public-sector-dataset-example/)
 - [Public Sector Regulation Example](https://apis.io/examples/public-sector/public-sector-regulation-example/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Public Sector — jsonschema rules](https://apis.io/rules/public-sector/public-sector-jsonschema-spectral-rules/)
+- [Public Sector API Rules](https://apis.io/rules/public-sector/public-sector-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Public Sector Authentication](https://apis.io/security/public-sector/public-sector-authentication/)
 - [Public Sector Domain Security](https://apis.io/security/public-sector/public-sector-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Getting started](https://dev.socrata.com/blog/2014/10/08/webinar-wrap-getting-started-civic-application-development.html)
 
 ## API Evangelist rating
 
